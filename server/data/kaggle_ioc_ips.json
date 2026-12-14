@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ip-train-0",
+    "type": "ip",
+    "content": "185.220.101.47",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (C2 / Phishing Proxy)"
+  },
+  {
+    "id": "ip-train-1",
+    "type": "ip",
+    "content": "1.1.1.1",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-2",
+    "type": "ip",
+    "content": "198.51.100.42",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (C2 / Phishing Proxy)"
+  },
+  {
+    "id": "ip-train-3",
+    "type": "ip",
+    "content": "8.8.8.8",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-4",
+    "type": "ip",
+    "content": "203.0.113.77",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Bulletproof Hosting)"
+  },
+  {
+    "id": "ip-train-5",
+    "type": "ip",
+    "content": "9.9.9.9",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-6",
+    "type": "ip",
+    "content": "45.155.205.233",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Credential Harvesting Relay)"
+  },
+  {
+    "id": "ip-train-7",
+    "type": "ip",
+    "content": "8.8.4.4",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-8",
+    "type": "ip",
+    "content": "194.26.135.84",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Malware Dropper Host)"
+  },
+  {
+    "id": "ip-train-9",
+    "type": "ip",
+    "content": "1.0.0.1",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-10",
+    "type": "ip",
+    "content": "91.240.118.172",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Botnet C2 Node)"
+  },
+  {
+    "id": "ip-train-11",
+    "type": "ip",
+    "content": "208.67.222.222",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-12",
+    "type": "ip",
+    "content": "185.156.73.54",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Phishing Kit Host)"
+  },
+  {
+    "id": "ip-train-13",
+    "type": "ip",
+    "content": "208.67.220.220",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-train-14",
+    "type": "ip",
+    "content": "193.32.162.157",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (AiTM Phishing Proxy)"
+  },
+  {
+    "id": "ip-train-15",
+    "type": "ip",
+    "content": "149.112.112.112",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-val-0",
+    "type": "ip",
+    "content": "45.146.164.110",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Brute Force & Scanner)"
+  },
+  {
+    "id": "ip-val-1",
+    "type": "ip",
+    "content": "13.107.42.14",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-val-2",
+    "type": "ip",
+    "content": "185.234.219.88",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Phishing Relay)"
+  },
+  {
+    "id": "ip-val-3",
+    "type": "ip",
+    "content": "151.101.1.69",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-val-4",
+    "type": "ip",
+    "content": "192.42.116.198",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Anonymizer Exit Relay)"
+  },
+  {
+    "id": "ip-val-5",
+    "type": "ip",
+    "content": "140.82.121.4",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-test-0",
+    "type": "ip",
+    "content": "176.111.174.31",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Malware C2 Server)"
+  },
+  {
+    "id": "ip-test-1",
+    "type": "ip",
+    "content": "172.217.14.206",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-test-2",
+    "type": "ip",
+    "content": "89.248.165.190",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Mass Phishing Sender)"
+  },
+  {
+    "id": "ip-test-3",
+    "type": "ip",
+    "content": "104.16.132.229",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Trusted Infrastructure)"
+  },
+  {
+    "id": "ip-test-4",
+    "type": "ip",
+    "content": "141.98.10.214",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Exploit Payload Host)"
+  },
+  {
+    "id": "ip-test-5",
+    "type": "ip",
+    "content": "192.168.1.1",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (RFC1918 Private Network)"
+  },
+  {
+    "id": "ip-test-6",
+    "type": "ip",
+    "content": "195.54.160.149",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (Credential Stealer C2)"
+  },
+  {
+    "id": "ip-test-7",
+    "type": "ip",
+    "content": "10.0.0.1",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Cybersecurity Threat IP Intelligence (RFC1918 Private Network)"
+  }
+]

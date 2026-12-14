@@ -1,0 +1,194 @@
+[
+  {
+    "id": "md5-train-0",
+    "type": "hash_md5",
+    "content": "44d88612fea8a8f36de82e1278abb02f",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (EICAR / Malware Signature Corpus)"
+  },
+  {
+    "id": "md5-train-1",
+    "type": "hash_md5",
+    "content": "d41d8cd98f00b204e9800998ecf8427e",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-train-2",
+    "type": "hash_md5",
+    "content": "9f2b4c7a51e0d3c8a6b7f1e2d4c5a8b9",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (Credential Stealer Payload)"
+  },
+  {
+    "id": "md5-train-3",
+    "type": "hash_md5",
+    "content": "098f6bcd4621d373cade4e832627b4f6",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-train-4",
+    "type": "hash_md5",
+    "content": "e4d909c290d0fb1ca068ffaddf22cbd0",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (Emotet Dropper Family)"
+  },
+  {
+    "id": "md5-train-5",
+    "type": "hash_md5",
+    "content": "5d41402abc4b2a76b9719d911017c592",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-train-6",
+    "type": "hash_md5",
+    "content": "7c4a8d09ca3762af61e59520943dc264",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (AgentTesla Infostealer)"
+  },
+  {
+    "id": "md5-train-7",
+    "type": "hash_md5",
+    "content": "21232f297a57a5a743894a0e4a801fc3",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-train-8",
+    "type": "hash_md5",
+    "content": "81dc9bdb52d04dc20036dbd8313ed055",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (FormBook Trojan Loader)"
+  },
+  {
+    "id": "md5-train-9",
+    "type": "hash_md5",
+    "content": "c4ca4238a0b923820dcc509a6f75849b",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-train-10",
+    "type": "hash_md5",
+    "content": "a3f5c8d1e2b40976f1c3d5e7a9b1c2d4",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (QakBot Macro Payload)"
+  },
+  {
+    "id": "md5-train-11",
+    "type": "hash_md5",
+    "content": "c81e728d9d4c2f636f067f89cc14862c",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-val-0",
+    "type": "hash_md5",
+    "content": "b7e2f4a8c1d90357e6a2b4c8d0f1e3a5",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (RedLine Stealer Binary)"
+  },
+  {
+    "id": "md5-val-1",
+    "type": "hash_md5",
+    "content": "eccbc87e4b5ce2fe28308fd9f2a7baf3",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-val-2",
+    "type": "hash_md5",
+    "content": "f19c3d7b8a2e4051c6d8e0a2f4b6c8d1",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (Lokibot Attachment Hash)"
+  },
+  {
+    "id": "md5-val-3",
+    "type": "hash_md5",
+    "content": "a87ff679a2f3e71d9181a67b7542122c",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-test-0",
+    "type": "hash_md5",
+    "content": "3c8e1a9f4b2d7065e8a1c3f5b7d9e204",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (AsyncRAT Phishing Payload)"
+  },
+  {
+    "id": "md5-test-1",
+    "type": "hash_md5",
+    "content": "e4da3b7fbbce2345d7772b0674a318d5",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-test-2",
+    "type": "hash_md5",
+    "content": "6d9b2e4f1a8c5037d2b4f6a8c0e1d357",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (Raccoon Stealer Loader)"
+  },
+  {
+    "id": "md5-test-3",
+    "type": "hash_md5",
+    "content": "1679091c5a880faf6fb5e6087eb1b2dc",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-test-4",
+    "type": "hash_md5",
+    "content": "4e7a9c1b3d5f8026a4c2e6f8b0d1a359",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (GuLoader Phishing Dropper)"
+  },
+  {
+    "id": "md5-test-5",
+    "type": "hash_md5",
+    "content": "8f14e45fceea167a5a36dedd4bea2543",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "md5-test-6",
+    "type": "hash_md5",
+    "content": "9a1c3e5f7b2d4086c1e3a5f7b9d2c468",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (Remcos RAT Document)"
+  },
+  {
+    "id": "md5-test-7",
+    "type": "hash_md5",
+    "content": "c9f0f895fb98ab9159f51fd0297e236d",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  }
+]

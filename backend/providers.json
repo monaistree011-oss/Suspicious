@@ -1,0 +1,151 @@
+[
+  {
+    "id": "gemini",
+    "label": "Google Gemini",
+    "tag": "Free tier",
+    "envKey": "GEMINI_API_KEY",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+    "defaultModel": "gemini-4-hydrogen",
+    "models": [
+      "gemini-4-hydrogen",
+      "gemini-3.1-flash-lite",
+      "gemini-4-neon"
+    ],
+    "freeModels": [
+      "gemini-4-hydrogen",
+      "gemini-3.1-flash-lite"
+    ],
+    "paidModels": [
+      "gemini-4-neon"
+    ],
+    "visionModels": [
+      "gemini-4-hydrogen",
+      "gemini-3.1-flash-lite",
+      "gemini-4-neon"
+    ],
+    "keyUrl": "https://aistudio.google.com/app/apikey",
+    "keyUrlText": "Get free key",
+    "keyPlaceholder": "AIzaSy...",
+    "requiresApiKey": true,
+    "requiresBaseUrl": false,
+    "external": true,
+    "description": "Google Gemini SDK with multimodal text, URL, and screenshot vision support."
+  },
+  {
+    "id": "openai",
+    "label": "OpenAI",
+    "tag": "API credits",
+    "envKey": "OPENAI_API_KEY",
+    "baseUrl": "https://api.openai.com/v1",
+    "defaultModel": "gpt-4o-mini",
+    "models": [
+      "gpt-4o-mini",
+      "gpt-4.1-mini",
+      "gpt-4o"
+    ],
+    "freeModels": [
+      "gpt-4o-mini",
+      "gpt-4.1-mini",
+      "gpt-4o"
+    ],
+    "paidModels": [],
+    "visionModels": [
+      "gpt-4o-mini",
+      "gpt-4.1-mini",
+      "gpt-4o"
+    ],
+    "keyUrl": "https://platform.openai.com/api-keys",
+    "keyUrlText": "Get key",
+    "keyPlaceholder": "sk-proj-...",
+    "requiresApiKey": true,
+    "requiresBaseUrl": false,
+    "external": true,
+    "description": "OpenAI Chat Completions API with multimodal vision analysis."
+  },
+  {
+    "id": "groq",
+    "label": "Groq",
+    "tag": "Free tier",
+    "envKey": "GROQ_API_KEY",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "defaultModel": "qwen/qwen3.8-27b",
+    "models": [
+      "qwen/qwen3.8-27b",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "freeModels": [
+      "qwen/qwen3.8-27b",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "paidModels": [],
+    "visionModels": [
+      "qwen/qwen3.8-27b"
+    ],
+    "keyUrl": "https://console.groq.com/keys",
+    "keyUrlText": "Get free key",
+    "keyPlaceholder": "gsk_...",
+    "requiresApiKey": true,
+    "requiresBaseUrl": false,
+    "external": true,
+    "description": "Low-latency OpenAI-compatible inference on Groq LPU."
+  },
+  {
+    "id": "openrouter",
+    "label": "OpenRouter",
+    "tag": "Free models",
+    "envKey": "OPENROUTER_API_KEY",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "defaultModel": "google/gemma-4-31b-it:free",
+    "models": [
+      "google/gemma-4-31b-it:free",
+      "openrouter/free",
+      "openai/gpt-4o-mini"
+    ],
+    "freeModels": [
+      "google/gemma-4-31b-it:free",
+      "openrouter/free"
+    ],
+    "paidModels": [
+      "openai/gpt-4o-mini"
+    ],
+    "visionModels": [
+      "google/gemma-4-31b-it:free",
+      "openai/gpt-4o-mini"
+    ],
+    "keyUrl": "https://openrouter.ai/keys",
+    "keyUrlText": "Get key",
+    "keyPlaceholder": "sk-or-v1-...",
+    "requiresApiKey": true,
+    "requiresBaseUrl": false,
+    "external": true,
+    "description": "Unified gateway to open-weight and commercial chat/vision models."
+  },
+  {
+    "id": "ollama",
+    "label": "Custom / Ollama",
+    "tag": "Self-hosted",
+    "envKey": "",
+    "baseUrl": "http://127.0.0.1:11434/v1",
+    "defaultModel": "llama3.2",
+    "models": [
+      "llama3.2",
+      "mistral"
+    ],
+    "freeModels": [
+      "llama3.2",
+      "mistral"
+    ],
+    "paidModels": [],
+    "visionModels": [],
+    "keyUrl": "https://ollama.com",
+    "keyUrlText": "Ollama docs",
+    "keyPlaceholder": "ollama (optional)",
+    "requiresApiKey": false,
+    "requiresBaseUrl": false,
+    "supportsCustomBaseUrl": true,
+    "external": false,
+    "description": "Local Ollama or custom OpenAI-compatible runtime (default http://127.0.0.1:11434/v1)."
+  }
+]

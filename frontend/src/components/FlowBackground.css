@@ -1,0 +1,17 @@
+.flow-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  background: #09090b;
+}
+
+.flow-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, .9), rgba(0, 0, 0, .8) 50%, rgba(0, 0, 0, .6));
+}
+
+.home-flow > .flow-background { border-radius: 20px; }
+[data-theme="light"] .flow-background { opacity: .18; }

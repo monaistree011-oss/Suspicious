@@ -1,0 +1,1110 @@
+/*
+ * glass.css — Dark Glassmorphism Design System (with Light-Glass variant)
+ * Every colour, blur, radius, and shadow lives here as CSS variables.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ═══════════════════════════════════════════════════════════════════════
+   1. DESIGN TOKENS — DARK GLASS (DEFAULT)
+   ═══════════════════════════════════════════════════════════════════════ */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Fonts */
+  --g-font-heading:      'Space Grotesk', 'Inter', -apple-system, sans-serif;
+  --g-font-body:         'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+
+  /* Primary Action */
+  --g-accent:            #00bc7d;
+  --g-accent-hover:      #00d48d;
+  --g-accent-text:       #04110b;
+  --g-accent-glow:       0 0 24px rgba(0, 188, 125, 0.35);
+  --g-accent-glow-hover: 0 0 32px rgba(0, 188, 125, 0.50);
+  --g-accent-soft:       rgba(0, 188, 125, 0.14);
+  --g-accent-border:     rgba(0, 188, 125, 0.34);
+
+  /* Hero Gradient Text */
+  --g-hero-gradient:     linear-gradient(90deg, #1fdc9a 0%, #0bc8e6 100%);
+
+  /* Base & Top Bar */
+  --g-bg:                #050505;
+  --g-topbar-bg:         #08080a;
+  --g-topbar-border:     rgba(255, 255, 255, 0.06);
+  --g-smoke-mid:         #313137;
+  --g-smoke-light:       #454549;
+
+  /* Glass Surfaces */
+  --g-card:              rgba(255, 255, 255, 0.06);
+  --g-card-hover:        rgba(255, 255, 255, 0.09);
+  --g-card-strong:       rgba(255, 255, 255, 0.08);
+  --g-card-subtle:       rgba(255, 255, 255, 0.04);
+  --g-card-fallback:     rgba(20, 20, 24, 0.90);
+  --g-card-border:       rgba(255, 255, 255, 0.12);
+  --g-card-border-hover: rgba(255, 255, 255, 0.20);
+  --g-card-border-top:   rgba(255, 255, 255, 0.18);
+  --g-card-shadow:       0 8px 32px rgba(0, 0, 0, 0.45);
+  --g-card-shadow-hover: 0 12px 36px rgba(0, 0, 0, 0.55);
+
+  /* Sidebar & Sticky & Overlay */
+  --g-sidebar-bg:        rgba(255, 255, 255, 0.05);
+  --g-sticky-bg:         rgba(8, 8, 10, 0.60);
+  --g-backdrop:          rgba(0, 0, 0, 0.50);
+  --g-popover-bg:        rgba(22, 22, 27, 0.92);
+  --g-tooltip-bg:        rgba(24, 24, 30, 0.95);
+
+  /* Blur & Radius */
+  --g-blur:              blur(20px) saturate(140%);
+  --g-blur-strong:       blur(28px) saturate(150%);
+  --g-blur-sticky:       blur(16px) saturate(135%);
+  --g-radius:            16px;
+  --g-radius-lg:         20px;
+  --g-radius-sm:         10px;
+  --g-radius-xs:         8px;
+
+  /* Text */
+  --g-text:              rgba(255, 255, 255, 0.92);
+  --g-text-muted:        rgba(255, 255, 255, 0.62);
+  --g-text-dim:          rgba(255, 255, 255, 0.35);
+
+  /* Dividers & Table Rows */
+  --g-divider:           rgba(255, 255, 255, 0.08);
+  --g-row-hover:         rgba(255, 255, 255, 0.05);
+
+  /* Inputs */
+  --g-input-bg:          rgba(255, 255, 255, 0.05);
+  --g-input-border:      rgba(255, 255, 255, 0.14);
+  --g-input-focus:       rgba(0, 188, 125, 0.60);
+
+  /* Progress & Charts */
+  --g-track:             rgba(255, 255, 255, 0.10);
+  --g-chart-grid:        rgba(255, 255, 255, 0.08);
+  --g-chart-axis:        rgba(255, 255, 255, 0.55);
+
+  /* Scrollbar */
+  --g-scroll:            rgba(255, 255, 255, 0.20);
+  --g-scroll-hover:      rgba(255, 255, 255, 0.34);
+
+  /* Skeleton Shimmer */
+  --g-skel-a:            rgba(255, 255, 255, 0.05);
+  --g-skel-b:            rgba(255, 255, 255, 0.12);
+
+  /* Semantic Colours (14% opacity fill + bright text + 1px matching border) */
+  --g-safe:              #34d399;
+  --g-safe-bg:           rgba(52, 211, 153, 0.14);
+  --g-safe-border:       rgba(52, 211, 153, 0.34);
+  --g-safe-glow:         0 0 12px rgba(52, 211, 153, 0.35);
+
+  --g-inconclusive:      #94a3b8;
+  --g-inconclusive-bg:   rgba(148, 163, 184, 0.14);
+  --g-inconclusive-border: rgba(148, 163, 184, 0.32);
+  --g-inconclusive-glow: 0 0 12px rgba(148, 163, 184, 0.25);
+
+  --g-suspicious:        #fbbf24;
+  --g-suspicious-bg:     rgba(251, 191, 36, 0.14);
+  --g-suspicious-border: rgba(251, 191, 36, 0.34);
+  --g-suspicious-glow:   0 0 12px rgba(251, 191, 36, 0.32);
+
+  --g-dangerous:         #f87171;
+  --g-dangerous-bg:      rgba(248, 113, 113, 0.14);
+  --g-dangerous-border:  rgba(248, 113, 113, 0.36);
+  --g-dangerous-glow:    0 0 14px rgba(248, 113, 113, 0.40);
+
+  --g-info:              #38bdf8;
+  --g-info-bg:           rgba(56, 189, 248, 0.14);
+  --g-info-border:       rgba(56, 189, 248, 0.32);
+
+  --g-fail-a:            rgba(255, 255, 255, 0.06);
+  --g-fail-b:            rgba(255, 255, 255, 0.13);
+  --g-fail-border:       rgba(148, 163, 184, 0.28);
+
+  /* Toast */
+  --g-toast-bg:          rgba(16, 40, 30, 0.82);
+  --g-toast-border:      rgba(52, 211, 153, 0.42);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   2. LIGHT-GLASS VARIANT (toggleable in Settings)
+   ═══════════════════════════════════════════════════════════════════════ */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --g-accent:            #00a86b;
+  --g-accent-hover:      #008f5b;
+  --g-accent-text:       #ffffff;
+  --g-accent-glow:       0 4px 18px rgba(0, 168, 107, 0.25);
+  --g-accent-glow-hover: 0 6px 24px rgba(0, 168, 107, 0.36);
+  --g-accent-soft:       rgba(0, 168, 107, 0.12);
+  --g-accent-border:     rgba(0, 168, 107, 0.30);
+
+  --g-hero-gradient:     linear-gradient(90deg, #00a86b 0%, #0284c7 100%);
+
+  --g-bg:                #eef1f7;
+  --g-topbar-bg:         rgba(255, 255, 255, 0.72);
+  --g-topbar-border:     rgba(15, 23, 42, 0.08);
+  --g-smoke-mid:         #dde3ef;
+  --g-smoke-light:       #e8ecf5;
+
+  --g-card:              rgba(255, 255, 255, 0.72);
+  --g-card-hover:        rgba(255, 255, 255, 0.86);
+  --g-card-strong:       rgba(255, 255, 255, 0.88);
+  --g-card-subtle:       rgba(15, 23, 42, 0.03);
+  --g-card-fallback:     rgba(255, 255, 255, 0.94);
+  --g-card-border:       rgba(15, 23, 42, 0.10);
+  --g-card-border-hover: rgba(15, 23, 42, 0.18);
+  --g-card-border-top:   rgba(255, 255, 255, 0.90);
+  --g-card-shadow:       0 8px 32px rgba(15, 23, 42, 0.07);
+  --g-card-shadow-hover: 0 12px 36px rgba(15, 23, 42, 0.11);
+
+  --g-sidebar-bg:        rgba(255, 255, 255, 0.68);
+  --g-sticky-bg:         rgba(238, 241, 247, 0.75);
+  --g-backdrop:          rgba(15, 23, 42, 0.35);
+  --g-popover-bg:        rgba(255, 255, 255, 0.96);
+  --g-tooltip-bg:        rgba(15, 23, 42, 0.92);
+
+  --g-text:              #0a1020;
+  --g-text-muted:        #4b5565;
+  --g-text-dim:          #8a94a6;
+
+  --g-divider:           rgba(15, 23, 42, 0.08);
+  --g-row-hover:         rgba(15, 23, 42, 0.04);
+
+  --g-input-bg:          rgba(255, 255, 255, 0.78);
+  --g-input-border:      rgba(15, 23, 42, 0.14);
+  --g-input-focus:       rgba(0, 168, 107, 0.55);
+
+  --g-track:             rgba(15, 23, 42, 0.09);
+  --g-chart-grid:        rgba(15, 23, 42, 0.08);
+  --g-chart-axis:        #5f6877;
+
+  --g-scroll:            rgba(15, 23, 42, 0.18);
+  --g-scroll-hover:      rgba(15, 23, 42, 0.30);
+
+  --g-skel-a:            rgba(15, 23, 42, 0.05);
+  --g-skel-b:            rgba(15, 23, 42, 0.11);
+
+  --g-safe:              #0d8a55;
+  --g-safe-bg:           rgba(13, 138, 85, 0.12);
+  --g-safe-border:       rgba(13, 138, 85, 0.28);
+  --g-safe-glow:         0 0 10px rgba(13, 138, 85, 0.20);
+
+  --g-inconclusive:      #5f6b7c;
+  --g-inconclusive-bg:   rgba(95, 107, 124, 0.12);
+  --g-inconclusive-border: rgba(95, 107, 124, 0.26);
+  --g-inconclusive-glow: 0 0 10px rgba(95, 107, 124, 0.15);
+
+  --g-suspicious:        #b45309;
+  --g-suspicious-bg:     rgba(245, 158, 11, 0.14);
+  --g-suspicious-border: rgba(245, 158, 11, 0.34);
+  --g-suspicious-glow:   0 0 10px rgba(245, 158, 11, 0.22);
+
+  --g-dangerous:         #c92a2a;
+  --g-dangerous-bg:      rgba(220, 38, 38, 0.12);
+  --g-dangerous-border:  rgba(220, 38, 38, 0.30);
+  --g-dangerous-glow:    0 0 10px rgba(220, 38, 38, 0.22);
+
+  --g-info:              #0284c7;
+  --g-info-bg:           rgba(2, 132, 199, 0.12);
+  --g-info-border:       rgba(2, 132, 199, 0.28);
+
+  --g-fail-a:            rgba(15, 23, 42, 0.05);
+  --g-fail-b:            rgba(15, 23, 42, 0.11);
+  --g-fail-border:       rgba(95, 107, 124, 0.28);
+
+  --g-toast-bg:          rgba(13, 138, 85, 0.92);
+  --g-toast-border:      rgba(13, 138, 85, 0.40);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   3. GLOBAL RESET
+   ═══════════════════════════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: var(--g-font-body);
+  color: var(--g-text);
+  background: var(--g-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--g-font-heading);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   4. FULL-VIEWPORT DARK SMOKY FLUID BACKGROUND
+   Black (#050505) top-left fading to mid-grey (#313137–#454549) bottom-right,
+   layered radial gradients + SVG feTurbulence/feDisplacementMap, 68s drift,
+   subtle dark vignette, static when prefers-reduced-motion.
+   ═══════════════════════════════════════════════════════════════════════ */
+@keyframes smokeDrift {
+  0% {
+    transform: translate3d(0%, 0%, 0) scale(1.06) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-2.5%, -1.5%, 0) scale(1.12) rotate(1.5deg);
+  }
+  100% {
+    transform: translate3d(1.5%, -2.5%, 0) scale(1.08) rotate(-1deg);
+  }
+}
+
+.glass-bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background-color: var(--g-bg);
+}
+
+/* Base diagonal smoky gradient + layered fluid radial plumes */
+.glass-bg-layer .smoke-fluid {
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(ellipse 65% 55% at 86% 88%, rgba(69, 69, 73, 0.85) 0%, rgba(49, 49, 55, 0.42) 44%, transparent 75%),
+    radial-gradient(ellipse 55% 48% at 68% 72%, rgba(58, 58, 64, 0.62) 0%, rgba(36, 36, 42, 0.25) 52%, transparent 78%),
+    radial-gradient(ellipse 46% 40% at 92% 45%, rgba(62, 62, 68, 0.42) 0%, transparent 70%),
+    radial-gradient(ellipse 52% 44% at 15% 18%, rgba(5, 5, 5, 0.95) 0%, transparent 72%),
+    linear-gradient(135deg, #050505 0%, #09090b 38%, #1d1d21 68%, #313137 86%, #454549 100%);
+  filter: url(#smoke-marble-filter);
+  animation: smokeDrift 72s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* Subtle dark vignette so text stays crisp and readable */
+.glass-bg-layer .vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 85% 85% at 50% 45%,
+    rgba(5, 5, 5, 0.10) 0%,
+    rgba(5, 5, 5, 0.42) 70%,
+    rgba(5, 5, 5, 0.72) 100%
+  );
+}
+
+[data-theme="light"] .glass-bg-layer .smoke-fluid {
+  background:
+    radial-gradient(ellipse 65% 55% at 88% 85%, rgba(186, 205, 232, 0.55) 0%, transparent 72%),
+    radial-gradient(ellipse 50% 45% at 12% 15%, rgba(208, 224, 246, 0.60) 0%, transparent 70%),
+    linear-gradient(135deg, #e6e8f4 0%, #eef0f7 50%, #f4f5f8 100%);
+  filter: none;
+}
+
+[data-theme="light"] .glass-bg-layer .vignette {
+  background: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-bg-layer .smoke-fluid {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   5. GLASS SURFACE UTILITIES + BACKDROP-FILTER FALLBACK
+   ═══════════════════════════════════════════════════════════════════════ */
+.glass-surface {
+  background: var(--g-card);
+  backdrop-filter: var(--g-blur);
+  -webkit-backdrop-filter: var(--g-blur);
+  border: 1px solid var(--g-card-border);
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), var(--g-card-shadow);
+  border-radius: var(--g-radius);
+}
+
+.glass-card {
+  background: var(--g-card);
+  backdrop-filter: var(--g-blur);
+  -webkit-backdrop-filter: var(--g-blur);
+  border: 1px solid var(--g-card-border);
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), var(--g-card-shadow);
+  border-radius: var(--g-radius);
+  transition: background 180ms ease, transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.glass-card-clickable:hover {
+  background: var(--g-card-hover);
+  border-color: var(--g-card-border-hover);
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), var(--g-card-shadow-hover);
+}
+
+.glass-sticky-header {
+  background: var(--g-sticky-bg);
+  backdrop-filter: var(--g-blur-sticky);
+  -webkit-backdrop-filter: var(--g-blur-sticky);
+  border-bottom: 1px solid var(--g-divider);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass-surface,
+  .glass-card,
+  .glass-sticky-header,
+  .MuiPaper-root {
+    background-color: var(--g-card-fallback) !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   6. MUI GLOBAL GLASS OVERRIDES
+   ═══════════════════════════════════════════════════════════════════════ */
+.MuiPaper-root {
+  background-color: var(--g-card) !important;
+  background-image: none !important;
+  backdrop-filter: var(--g-blur);
+  -webkit-backdrop-filter: var(--g-blur);
+  border: 1px solid var(--g-card-border) !important;
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), var(--g-card-shadow) !important;
+}
+
+/* Drawer & Modal — stronger glass */
+.MuiDrawer-paper {
+  background-color: var(--g-card-strong) !important;
+  backdrop-filter: var(--g-blur-strong) !important;
+  -webkit-backdrop-filter: var(--g-blur-strong) !important;
+  border-left: 1px solid var(--g-card-border) !important;
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), 0 12px 48px rgba(0, 0, 0, 0.60) !important;
+}
+
+.MuiDialog-paper {
+  background-color: var(--g-card-strong) !important;
+  backdrop-filter: var(--g-blur-strong) !important;
+  -webkit-backdrop-filter: var(--g-blur-strong) !important;
+  border: 1px solid var(--g-card-border) !important;
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), 0 24px 64px rgba(0, 0, 0, 0.70) !important;
+}
+
+.MuiMenu-paper,
+.MuiPopover-paper {
+  background-color: var(--g-popover-bg) !important;
+  backdrop-filter: var(--g-blur) !important;
+  -webkit-backdrop-filter: var(--g-blur) !important;
+  border: 1px solid var(--g-card-border) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55) !important;
+}
+
+.MuiList-root {
+  background: transparent !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   7. SKELETON SHIMMER (dark shimmer)
+   ═══════════════════════════════════════════════════════════════════════ */
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, var(--g-skel-a) 25%, var(--g-skel-b) 50%, var(--g-skel-a) 75%);
+  background-size: 1200px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   8. HATCHED FAILURE
+   ═══════════════════════════════════════════════════════════════════════ */
+.hatched-failure {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--g-fail-a), var(--g-fail-a) 3px,
+    var(--g-fail-b) 3px, var(--g-fail-b) 6px
+  );
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   9. HERO GRADIENT TEXT
+   ═══════════════════════════════════════════════════════════════════════ */
+.hero-gradient-text {
+  background: var(--g-hero-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   10. SCROLLBAR
+   ═══════════════════════════════════════════════════════════════════════ */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--g-scroll); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--g-scroll-hover); }
+
+/* ═══════════════════════════════════════════════════════════════════════
+   11. UTILITIES & PILL BUTTONS
+   ═══════════════════════════════════════════════════════════════════════ */
+.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--g-card);
+  backdrop-filter: var(--g-blur-sticky);
+  -webkit-backdrop-filter: var(--g-blur-sticky);
+  border: 1px solid var(--g-card-border);
+  box-shadow: inset 0 1px 0 var(--g-card-border-top);
+  color: var(--g-text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 150ms ease, transform 150ms ease, border-color 150ms ease;
+  text-decoration: none;
+}
+
+.btn-pill:hover {
+  background: var(--g-card-hover);
+  border-color: var(--g-card-border-hover);
+  transform: translateY(-1px);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   12. FILE & EMAIL SCAN CARDS (DetectionDetails, RiskMeter, ModuleEvidenceCard)
+   ═══════════════════════════════════════════════════════════════════════ */
+.sd-panel {
+  min-width: 0;
+  border: 1px solid var(--g-card-border);
+  border-radius: var(--g-radius);
+  background: var(--g-card);
+  backdrop-filter: var(--g-blur);
+  -webkit-backdrop-filter: var(--g-blur);
+  box-shadow: inset 0 1px 0 var(--g-card-border-top), var(--g-card-shadow);
+  overflow: hidden;
+  padding: 18px 20px;
+}
+
+.sd-panel-title {
+  margin: 0;
+  font-family: var(--g-font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--g-text);
+}
+
+.sd-analysis-empty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px dashed var(--g-card-border);
+  border-radius: 10px;
+  background: var(--g-card-subtle);
+  color: var(--g-text-muted);
+}
+
+.sd-analysis-empty-icon {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--g-primary-soft-bg);
+  color: var(--g-primary);
+}
+
+.sd-analysis-empty strong {
+  display: block;
+  color: var(--g-text);
+  font-size: 13.5px;
+  line-height: 1.3;
+}
+
+.sd-analysis-empty span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.sd-scan-target {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--g-card-border);
+  border-radius: 10px;
+  background: var(--g-card-subtle);
+}
+
+.sd-scan-target span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--g-text);
+}
+
+.sd-scan-target b {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sd-tone-phishing,
+.sd-tone-dangerous {
+  color: var(--g-dangerous);
+}
+
+.sd-tone-suspicious {
+  color: var(--g-suspicious);
+}
+
+.sd-tone-safe {
+  color: var(--g-safe);
+}
+
+.sd-scan-target b.sd-tone-phishing,
+.sd-scan-target b.sd-tone-dangerous {
+  color: var(--g-dangerous);
+  background: var(--g-dangerous-bg);
+  border: 1px solid var(--g-dangerous-border);
+}
+
+.sd-scan-target b.sd-tone-suspicious {
+  color: var(--g-suspicious);
+  background: var(--g-suspicious-bg);
+  border: 1px solid var(--g-suspicious-border);
+}
+
+.sd-scan-target b.sd-tone-safe {
+  color: var(--g-safe);
+  background: var(--g-safe-bg);
+  border: 1px solid var(--g-safe-border);
+}
+
+.sd-details-body {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+
+.sd-risk-meter {
+  --meter-color: var(--g-safe);
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.sd-risk-meter.warning {
+  --meter-color: var(--g-suspicious);
+}
+
+.sd-risk-meter.danger {
+  --meter-color: var(--g-dangerous);
+}
+
+.sd-risk-ring {
+  width: 136px;
+  height: 136px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  box-shadow: 0 0 22px color-mix(in srgb, var(--meter-color), transparent 76%);
+}
+
+.sd-risk-core {
+  width: 94px;
+  height: 94px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border-radius: 50%;
+  background: var(--g-card-fallback);
+  border: 1px solid var(--g-card-border);
+  text-align: center;
+}
+
+.sd-risk-core strong {
+  font-size: 25px;
+  line-height: 1;
+  color: var(--g-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.sd-risk-core span {
+  color: var(--g-text-muted);
+  font-size: 11px;
+}
+
+.sd-risk-meter > b {
+  color: var(--meter-color);
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.sd-detail-rows {
+  min-width: 0;
+  display: grid;
+}
+
+.sd-detail-row {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(128px, max-content) minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--g-divider);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.sd-detail-row:first-child {
+  padding-top: 2px;
+}
+
+.sd-detail-row:last-child {
+  padding-bottom: 2px;
+  border-bottom: none;
+}
+
+.sd-detail-row span,
+.sd-detail-row strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sd-detail-row span {
+  color: var(--g-text-muted);
+  white-space: nowrap;
+}
+
+.sd-detail-row strong {
+  justify-self: end;
+  max-width: 100%;
+  color: var(--g-text);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.sd-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11.5px;
+  letter-spacing: -0.01em;
+}
+
+.sd-module-evidence-head {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.sd-module-evidence-head > div:last-child {
+  min-width: 0;
+}
+
+.sd-module-evidence-head strong,
+.sd-module-evidence-head span {
+  display: block;
+}
+
+.sd-module-evidence-head strong {
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.sd-module-evidence-head span {
+  margin-top: 4px;
+  color: var(--g-text-muted);
+  font-size: 13.5px;
+  overflow-wrap: anywhere;
+}
+
+.sd-module-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sd-module-detail-row {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(100px, max-content) minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 9px 12px;
+  border: 1px solid var(--g-card-border);
+  border-radius: 10px;
+  background: var(--g-card-subtle);
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+.sd-module-detail-row span,
+.sd-module-detail-row strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sd-module-detail-row span {
+  color: var(--g-text-muted);
+}
+
+.sd-module-detail-row strong {
+  justify-self: end;
+  color: var(--g-text);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 720px) {
+  .sd-details-body,
+  .sd-module-evidence-head {
+    grid-template-columns: 1fr;
+    justify-items: stretch;
+  }
+  .sd-detail-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .sd-detail-row span {
+    white-space: normal;
+  }
+  .sd-module-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   13. SECURITY DASHBOARD STAT GRID & ICON BADGES
+   ═══════════════════════════════════════════════════════════════════════ */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 13px;
+}
+
+.stat-card {
+  min-width: 0;
+  min-height: 122px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px;
+  overflow: hidden;
+  border: 1px solid var(--g-card-border);
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.032), rgba(255, 255, 255, 0)),
+    rgba(11, 18, 32, 0.96);
+  box-shadow: 0 14px 42px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  color: inherit;
+  font: inherit;
+}
+
+.stat-card.clickable {
+  cursor: pointer;
+}
+
+.stat-copy {
+  min-width: 0;
+}
+
+.stat-card .stat-copy > strong {
+  display: block;
+  font-size: 26px;
+  line-height: 1.05;
+  color: #f8fafc;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-card .stat-copy > span {
+  display: block;
+  min-height: 34px;
+  margin-top: 7px;
+  color: #dbeafe;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.stat-card small {
+  display: block;
+  margin-top: 8px;
+  color: #86efac;
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+.icon-badge {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  flex: 0 0 44px;
+  aspect-ratio: 1;
+  display: grid !important;
+  place-items: center;
+  border-radius: 50%;
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.icon-badge svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  stroke-width: 2;
+}
+
+.red .icon-badge,
+.icon-badge.red {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.18);
+}
+
+.blue .icon-badge,
+.icon-badge.blue {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.green .icon-badge,
+.icon-badge.green {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.18);
+}
+
+.amber .icon-badge,
+.icon-badge.amber {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.18);
+}
+
+.purple .icon-badge,
+.icon-badge.purple {
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.18);
+}
+
+[data-theme="light"] .stat-card {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(248, 250, 252, 0.94)),
+    var(--g-card);
+  box-shadow: var(--g-card-shadow);
+}
+
+[data-theme="light"] .stat-card .stat-copy > strong {
+  color: var(--g-text);
+}
+
+[data-theme="light"] .stat-card .stat-copy > span {
+  color: #1e293b;
+}
+
+[data-theme="light"] .stat-card small {
+  color: #15803d;
+}
+
+[data-theme="light"] .red .icon-badge,
+[data-theme="light"] .icon-badge.red {
+  color: #dc2626;
+}
+
+[data-theme="light"] .blue .icon-badge,
+[data-theme="light"] .icon-badge.blue {
+  color: #2563eb;
+}
+
+[data-theme="light"] .green .icon-badge,
+[data-theme="light"] .icon-badge.green {
+  color: #16a34a;
+}
+
+[data-theme="light"] .amber .icon-badge,
+[data-theme="light"] .icon-badge.amber {
+  color: #d97706;
+}
+
+[data-theme="light"] .purple .icon-badge,
+[data-theme="light"] .icon-badge.purple {
+  color: #7c3aed;
+}
+
+@media (max-width: 1200px) {
+  .stat-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   14. MODEL PERFORMANCE GRID, CONFUSION MATRIX & LEARNING GUARD
+   ═══════════════════════════════════════════════════════════════════════ */
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.metric-card {
+  min-height: 116px;
+}
+
+.model-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.confusion-matrix {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 110px repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.matrix-label,
+.matrix-cell {
+  min-height: 74px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.matrix-label {
+  color: var(--g-text-muted);
+  font-weight: 600;
+}
+
+.matrix-cell.correct {
+  color: #bbf7d0;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.28);
+}
+
+.matrix-cell.incorrect {
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.26);
+}
+
+.matrix-cell strong {
+  font-size: 21px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.learning-guard {
+  display: grid;
+}
+
+.learning-guard > div {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.42fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--g-divider);
+}
+
+.learning-guard > div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.learning-guard span {
+  color: var(--g-text-muted);
+  font-size: 12.5px;
+}
+
+.learning-guard strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--g-text);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: right;
+}
+
+[data-theme="light"] .matrix-cell.correct {
+  color: #166534;
+  background: rgba(22, 163, 74, 0.12);
+  border: 1px solid rgba(22, 163, 74, 0.26);
+}
+
+[data-theme="light"] .matrix-cell.incorrect {
+  color: #b91c1c;
+  background: rgba(220, 38, 38, 0.10);
+  border: 1px solid rgba(220, 38, 38, 0.24);
+}
+
+@media (max-width: 1100px) {
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .model-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+  .confusion-matrix {
+    grid-template-columns: 78px repeat(2, minmax(0, 1fr));
+  }
+  .learning-guard > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .learning-guard strong {
+    text-align: left;
+  }
+}
+
+

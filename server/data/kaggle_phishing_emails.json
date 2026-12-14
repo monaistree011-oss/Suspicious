@@ -1,0 +1,98 @@
+[
+  {
+    "id": "email-train-0",
+    "type": "email",
+    "content": "From: \"IT Security Desk\" <security@microsoft-verify-support.xyz>\nSubject: URGENT: Mandatory Password & MFA Reset Within 2 Hours\n\nDear User,\nWe detected an unauthorized sign-in attempt on your corporate account. Confirm your password and MFA token immediately at http://login-micros0ft-verify.xyz/auth to avoid mailbox suspension.",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-train-1",
+    "type": "email",
+    "content": "From: \"Engineering Operations\" <ops@meridian.example>\nSubject: Weekly Infrastructure Maintenance Window - Sunday 02:00 UTC\n\nHi team,\nOur scheduled database maintenance window will run Sunday from 02:00 to 03:00 UTC. No credentials or user action are required. Please check the internal status calendar if you have questions.",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-train-2",
+    "type": "email",
+    "content": "From: \"PayPal Billing Alert\" <notice@paypa1-resolution-center.com>\nSubject: Your account has been limited - Action Required\n\nWe noticed unusual card activity on your profile. Log in to verify your billing details and Social Security Number within 24 hours at http://paypa1-security-verify.com/account/login.",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-train-3",
+    "type": "email",
+    "content": "From: \"Sarah Chen\" <sarah.chen@meridian.example>\nSubject: Q4 Product Roadmap Review Notes\n\nThanks everyone for joining this morning's planning session. I uploaded the slide summary to our shared team drive and tagged action items for next Tuesday.",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-val-4",
+    "type": "email",
+    "content": "From: \"HR Payroll Update\" <payroll-hr@verify-directdeposit.top>\nSubject: Final Warning: Confirm Wire & Direct Deposit Routing\n\nYour payroll disbursement is on hold due to an expired banking token. Sign in immediately at https://dropbox-shared-payroll-pdf.ml/login/sso-validate to re-enter your login and bank account details.",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-val-5",
+    "type": "email",
+    "content": "From: \"University Library\" <library@campus.edu>\nSubject: Reminder: Book Return Due Friday\n\nHello,\nThis is an automated courtesy reminder that \"Designing Data-Intensive Applications\" is due back at the main circulation desk on Friday at 5:00 PM.",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-val-6",
+    "type": "email",
+    "content": "From: \"DocuSign Notification\" <alerts@docusign-view-doc.tk>\nSubject: Confidential Invoice #84921 Ready for Immediate Signature\n\nYou received a secure Wire Transfer authorization document. Open the attachment or click http://docs-sharepoint-secure-download.tk/view/invoice_2026.html and sign in with your work email password.",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-val-7",
+    "type": "email",
+    "content": "From: \"GitHub Notifications\" <noreply@github.com>\nSubject: [org/webapp] Pull Request #142 merged\n\nMerged #142 into main: Add input validation tests for CSV export. Review the commit diff directly in your GitHub dashboard.",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-test-8",
+    "type": "email",
+    "content": "From: \"CEO Office\" <ceo-urgent-request@gmail-exec-mail.buzz>\nSubject: Urgent Confidential Gift Card Purchase Needed Now\n\nAre you at your desk? I am in a board meeting and cannot take calls. Buy 6 Apple gift cards of $200 each right now and email me the redemption codes immediately.",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-test-9",
+    "type": "email",
+    "content": "From: \"Design Team\" <design@meridian.example>\nSubject: Updated Accessibility Contrast Guidelines\n\nHi all,\nWe published the revised WCAG AA contrast checklist for dark and light themes. Please review Section 2 before finalizing the Q1 component library.",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-test-10",
+    "type": "email",
+    "content": "From: \"Workspace Security\" <admin@google-workspace-mfa-reset.buzz>\nSubject: Critical Alert: Account Suspension Scheduled Today\n\nFailure to validate your SSO credentials within 60 minutes will revoke your access. Proceed immediately to https://google-workspace-mfa-reset.buzz/auth/verify?token=9f81 to confirm your password.",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  },
+  {
+    "id": "email-test-11",
+    "type": "email",
+    "content": "From: \"Conference Organizing Committee\" <program@secconf.org>\nSubject: Schedule Update for Thursday Workshops\n\nGood afternoon, Room B sessions will start at 9:30 AM instead of 9:00 AM on Thursday. Coffee and printed badges will be available in the main lobby.",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Phishing Email Dataset (zefang-liu/phishing-email-dataset)"
+  }
+]

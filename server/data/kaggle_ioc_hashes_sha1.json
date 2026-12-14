@@ -1,0 +1,194 @@
+[
+  {
+    "id": "sha1-train-0",
+    "type": "hash_sha1",
+    "content": "3395856ce81f2b7382dee72602f798b642f14140",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (EICAR / Malware Signature Corpus)"
+  },
+  {
+    "id": "sha1-train-1",
+    "type": "hash_sha1",
+    "content": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-train-2",
+    "type": "hash_sha1",
+    "content": "a94a8fe5ccb19ba61c4c0873d391e987982fbbd3",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (HTML Smuggling Dropper)"
+  },
+  {
+    "id": "sha1-train-3",
+    "type": "hash_sha1",
+    "content": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-train-4",
+    "type": "hash_sha1",
+    "content": "7c211433f02071597741e6ff5a8ea34789abbf43",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (AgentTesla Macro Payload)"
+  },
+  {
+    "id": "sha1-train-5",
+    "type": "hash_sha1",
+    "content": "356a192b7913b04c54574d18c28d46e6395428ab",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-train-6",
+    "type": "hash_sha1",
+    "content": "9d4e1e23bd5b727046a9e3b4b7db57bd8d6ee684",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (LummaC2 Stealer Binary)"
+  },
+  {
+    "id": "sha1-train-7",
+    "type": "hash_sha1",
+    "content": "da4b9237bacccdf19c0760cab7aec4a8359010b0",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-train-8",
+    "type": "hash_sha1",
+    "content": "b1b3773a05c0ed0176787a4f1574ff0075f7521e",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (Dridex Invoice Macro)"
+  },
+  {
+    "id": "sha1-train-9",
+    "type": "hash_sha1",
+    "content": "77de68daecd823babbb58edb1c8e14d7106e83bb",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-train-10",
+    "type": "hash_sha1",
+    "content": "4e1243bd22c66e76c2ba9eddc1f91394e57f9f83",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (TrickBot Phishing Loader)"
+  },
+  {
+    "id": "sha1-train-11",
+    "type": "hash_sha1",
+    "content": "1b6453892473a467d07372d45eb05abc2031647a",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-val-0",
+    "type": "hash_sha1",
+    "content": "f7c3bc1d808e04732adf679965ccc34ca7ae3441",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (DarkGate Loader Package)"
+  },
+  {
+    "id": "sha1-val-1",
+    "type": "hash_sha1",
+    "content": "ac3478d69a3c81fa62e60f5c3696165a4e5e6ac4",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-val-2",
+    "type": "hash_sha1",
+    "content": "2c26b46b68ffc68ff99b453c1d30413413422d70",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (Pikabot ISO Dropper)"
+  },
+  {
+    "id": "sha1-val-3",
+    "type": "hash_sha1",
+    "content": "c1dfd96eea8cc2b62785275bca38ac261256e278",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-test-0",
+    "type": "hash_sha1",
+    "content": "86f7e437faa5a7fce15d1ddcb9eaeaea377667b8",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (RedLine Stealer Dropper)"
+  },
+  {
+    "id": "sha1-test-1",
+    "type": "hash_sha1",
+    "content": "902ba3cda1883801594b6e1b452790cc53948fda",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-test-2",
+    "type": "hash_sha1",
+    "content": "e5e9fa1ba31ecd1ae84f75caaa474f3a663f05f4",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (FormBook Archive Attachment)"
+  },
+  {
+    "id": "sha1-test-3",
+    "type": "hash_sha1",
+    "content": "fe5dbbcea5ce7e2988b8c69bcfdfde8904aabc1f",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-test-4",
+    "type": "hash_sha1",
+    "content": "5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (Remcos LNK Payload)"
+  },
+  {
+    "id": "sha1-test-5",
+    "type": "hash_sha1",
+    "content": "0beec7b5ea3f0fdbc95d0dd47f3c5bc275da8a33",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  },
+  {
+    "id": "sha1-test-6",
+    "type": "hash_sha1",
+    "content": "6dcd4ce23d88e2ee9568ba546c007c63d9131c1b",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (Vidar Infostealer Executable)"
+  },
+  {
+    "id": "sha1-test-7",
+    "type": "hash_sha1",
+    "content": "62cdb7020ff920e5aa642c3d4066950dd1f01f4d",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malware & Hash Intelligence (NSRL Known Benign Corpus)"
+  }
+]

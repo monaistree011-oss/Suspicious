@@ -1,0 +1,802 @@
+[
+  {
+    "id": "url-train-0",
+    "type": "url",
+    "content": "http://paypa1-security-verify.com/account/login?session=expired",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-1",
+    "type": "url",
+    "content": "https://www.paypal.com/us/signin",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-2",
+    "type": "url",
+    "content": "http://login-micros0ft-verify.xyz/oauth2/authorize",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-3",
+    "type": "url",
+    "content": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-4",
+    "type": "url",
+    "content": "http://198.51.100.42/apple-id/unlock-account.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-5",
+    "type": "url",
+    "content": "https://support.apple.com/en-us/HT204106",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-6",
+    "type": "url",
+    "content": "https://dhl-express-parcel-fee.top/track/confirm-payment",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-7",
+    "type": "url",
+    "content": "https://www.dhl.com/global-en/home/tracking.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-8",
+    "type": "url",
+    "content": "http://chase-banking-alert-update.click/verify/credentials",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-9",
+    "type": "url",
+    "content": "https://www.chase.com/personal/checking",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-val-10",
+    "type": "url",
+    "content": "https://amazon-prime-billing-suspend.support/signin/confirm",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-val-11",
+    "type": "url",
+    "content": "https://www.amazon.com/gp/css/homepage.html",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-val-12",
+    "type": "url",
+    "content": "http://netflix-billing-hold.work/account/payment-update",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-val-13",
+    "type": "url",
+    "content": "https://help.netflix.com/en/node/412",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-val-14",
+    "type": "url",
+    "content": "http://docs-sharepoint-secure-download.tk/view/invoice_2026.html",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-val-15",
+    "type": "url",
+    "content": "https://developer.mozilla.org/en-US/docs/Web/Security",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-16",
+    "type": "url",
+    "content": "https://google-workspace-mfa-reset.buzz/auth/verify?token=9f81",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-17",
+    "type": "url",
+    "content": "https://workspace.google.com/security/",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-18",
+    "type": "url",
+    "content": "http://dropbox-shared-payroll-pdf.ml/login/sso-validate",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-19",
+    "type": "url",
+    "content": "https://www.dropbox.com/features/security",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-20",
+    "type": "url",
+    "content": "https://irs-tax-refund-claim.gq/portal/ssn-verification",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-21",
+    "type": "url",
+    "content": "https://www.irs.gov/refunds",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-22",
+    "type": "url",
+    "content": "http://github-token-audit-verify.pw/settings/tokens",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-test-23",
+    "type": "url",
+    "content": "https://github.com/security",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-124",
+    "type": "url",
+    "content": "tunnekylmyysmiddletonii.02leds.com/me4xcdste0.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-125",
+    "type": "url",
+    "content": "hollywoodland.org/?p=29",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-10",
+    "type": "url",
+    "content": "freitaspedrasdecorativas.com.br/website/wp-admin/images/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-127",
+    "type": "url",
+    "content": "usa-people-search.com/Find-Carla-Brown-IA.aspx",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-13",
+    "type": "url",
+    "content": "findtofind.info/wp-content/themes/twentyfifteen/inc/index.html",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-129",
+    "type": "url",
+    "content": "taiwanteastore.com/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-25",
+    "type": "url",
+    "content": "cmodkwsxu.biz/data/info.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-131",
+    "type": "url",
+    "content": "citizendia.org/Morocco_national_football_team",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-51",
+    "type": "url",
+    "content": "espm.co.il/wp-includes/js/plupload/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-133",
+    "type": "url",
+    "content": "www.luckybell.com/index/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-53",
+    "type": "url",
+    "content": "jnzbtb.cn/images/?http://us.battle.net/login/en=",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-11",
+    "type": "url",
+    "content": "absoluteastronomy.com/topics/TV5MONDE",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-55",
+    "type": "url",
+    "content": "folueopa.top/read.php?f=0.dat",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-12",
+    "type": "url",
+    "content": "readprint.com/online-books/a",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-70",
+    "type": "url",
+    "content": "services-runescape-com-sm-forums.totalh.net/m=weblogin.loginform.ws-mod=wwwssl=1reauth=1dest=account_settings.ws.html",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-15",
+    "type": "url",
+    "content": "flickeralley.com/fat_soviet_01.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-78",
+    "type": "url",
+    "content": "paypal-en-cg-bin-webscr-cmd.com.plantillasmlibre.com.ar/paypal/paypal/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-16",
+    "type": "url",
+    "content": "hpfirefighter.com/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-96",
+    "type": "url",
+    "content": "lazikakhaoko.com/Jwdk90xAS2H/w9Pzm17uHpAaBho.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-17",
+    "type": "url",
+    "content": "school.mech.uwa.edu.au/~jamest/shearmagic/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-97",
+    "type": "url",
+    "content": "thecafe7.com/modules/mod_newsflash/mod_newsflash_idx.php?id=",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-20",
+    "type": "url",
+    "content": "en.wikipedia.org/wiki/Elimination_Chamber",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-99",
+    "type": "url",
+    "content": "googleapists.com/maps/jsquery.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-21",
+    "type": "url",
+    "content": "supaprice.co.uk/p/result.jsp?ga=uk9&q=signed+stoke+city+shirt",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-103",
+    "type": "url",
+    "content": "boonvillenc.org/~stevepia/demo/wbsccr.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-22",
+    "type": "url",
+    "content": "flickr.com/photos/hutchike/214084936/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-115",
+    "type": "url",
+    "content": "two.djsliufhgs.biz/i23wdvpman\\ndkoawit6.com/ik/redir.php?url=http://two.djsliufhgs.biz/i23wdvpman",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-24",
+    "type": "url",
+    "content": "pics.smashits.com/ram-sampath-sona.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-119",
+    "type": "url",
+    "content": "new.sever86.ru/wp-content/themes/Crevision/Easyweb%20TD%20Bank%20Trust%20Canada%20Online%20Banking/index.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-27",
+    "type": "url",
+    "content": "www.tir.co.uk/_servs_render.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-120",
+    "type": "url",
+    "content": "91.239.25.139:6892",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-28",
+    "type": "url",
+    "content": "charlienewton.com/bio.php",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-126",
+    "type": "url",
+    "content": "jrupsyx.market-update2017.com/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-29",
+    "type": "url",
+    "content": "skyarts.co.uk/music/article/queen-rock-montreal/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-158",
+    "type": "url",
+    "content": "dropdocuview.com/bDBsIZn2/default.php?valid&amp;autocache=docs=folder&amp;.done=view&amp;f9fcba0dc1bf69baa49c46d377e02028=xlspdf=",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-30",
+    "type": "url",
+    "content": "ourcampaigns.com/CandidateDetail.html?CandidateID=4743",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-137",
+    "type": "url",
+    "content": "eu.diablo.net.ca.ym-login.in/login.html?app=wam&amp;amp;ref=worldofwarcraft.com/account/&amp;amp;eor=0&amp;amp;app=bam/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-32",
+    "type": "url",
+    "content": "wn.com/1910s",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-143",
+    "type": "url",
+    "content": "inpmall.com/letsmall/bdata/update/handelsbanken/update/secure/banking/handelsbanken/Login.htm",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-34",
+    "type": "url",
+    "content": "sportsillustrated.cnn.com/basketball/nba/players/4491/index.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-148",
+    "type": "url",
+    "content": "hjartholm.no/blog/wp-includes/js/bookmark/index.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-35",
+    "type": "url",
+    "content": "hsx.com/security/view/SAFEW",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-150",
+    "type": "url",
+    "content": "bearbenz.org/KXgbf8OPLMo/webscrprim.php?YmVhcmJlbnoub3JnuhOTG57kUJHNN54221oPLKj988777AOP784MTM1ODAxNzQxNQ==",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-37",
+    "type": "url",
+    "content": "myspace.com/bruce350",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-151",
+    "type": "url",
+    "content": "paypal.com.cgi-bin.login1589114111g859f.sonreir.cl/paypal/2/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-38",
+    "type": "url",
+    "content": "askbiography.com/bio/Irvin_Pelletier.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-153",
+    "type": "url",
+    "content": "vswaagv.org/apache_handler.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-40",
+    "type": "url",
+    "content": "hemophiliaillinois.org/locator.htm",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-157",
+    "type": "url",
+    "content": "2.3.115.156:35516/bpNSaY0hk",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-41",
+    "type": "url",
+    "content": "nibs.com/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-174",
+    "type": "url",
+    "content": "j.gs/2912956/paypalcomuscgi-binwebscrcmdlogin-s",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-42",
+    "type": "url",
+    "content": "visitstoke.co.uk/thedms.aspx?dms=13&venue=2223012",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-160",
+    "type": "url",
+    "content": "babymode.com.au/googleshopping/login/ppzg/?/webscr?cmd=_signin&dispatch=EjPQnPsvintMFjVEDbBJDcUwUhDt27SQP3WVGHXpxFlSx9YYNs&email",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-47",
+    "type": "url",
+    "content": "sports.yahoo.com/tennis/blog/busted_racquet/post/Previewing-the-France-Serbia-Davis-Cup-final?urn=ten-291320",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-168",
+    "type": "url",
+    "content": "adregionet.pl/wp-content/plugins/akismet/6382888375/745353769679/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-50",
+    "type": "url",
+    "content": "zcclaw.com/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-170",
+    "type": "url",
+    "content": "91.239.24.170:6892",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-52",
+    "type": "url",
+    "content": "tvguide.com/celebrities/larry-vincent/187306",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-171",
+    "type": "url",
+    "content": "www.dorotakatende.com/images/stories/food/bofaaa/go.phpsection=72703&amp;reason=&amp;portal=&amp;dltoken=aca1954e8162992e68e5befb5750a62e/",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-54",
+    "type": "url",
+    "content": "forums.majorgeeks.com/forumdisplay.php?f=35",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-172",
+    "type": "url",
+    "content": "www.nembi.com.br/plugins/user/paypal/login.php?cmd=_login-run&dispatch=5885d80a13c0db1f1ff80d546411d7f8a8350c132bc41e0934cfc023d4e8f9e5",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-56",
+    "type": "url",
+    "content": "noehill.com/nevada_county_california/cal1012.asp",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-186",
+    "type": "url",
+    "content": "rjblawfirm.com/business/index.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-57",
+    "type": "url",
+    "content": "local.yahoo.com/info-21495143-ktvu-oakland",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-176",
+    "type": "url",
+    "content": "ucjpevjjl.work/data/info.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-59",
+    "type": "url",
+    "content": "youtube.com/watch?v=aEtmx-nW7fY",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-179",
+    "type": "url",
+    "content": "guiadelacerveza.cl/walkingbank/walkingbank/walkingbank/index.php",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-60",
+    "type": "url",
+    "content": "imdb.com/title/tt0253474/",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-181",
+    "type": "url",
+    "content": "218.54.139.20/example/McAltLib.dll",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-61",
+    "type": "url",
+    "content": "linkedin.com/pub/robic-joel/2/a05/664",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-182",
+    "type": "url",
+    "content": "bhejacry.com/wp-includes/js/jcrop/gucci2014/gdocs/pvalidate.html",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-62",
+    "type": "url",
+    "content": "hollywoodreporter.com/race/paramounts-jason-reitman-directed-young-231462",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-183",
+    "type": "url",
+    "content": "www.incemotorbobinaj.com/wp-admin/css/ops/okiil!!!az/content/update.php?cmd=_login-done&login_access=1193476743",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-63",
+    "type": "url",
+    "content": "twitvid.com/7X4RK",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-187",
+    "type": "url",
+    "content": "kranskotaren.se/wordpress/wp-includes/js/crop/document/index.htm",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  },
+  {
+    "id": "url-train-65",
+    "type": "url",
+    "content": "ohioline.osu.edu/hyg-fact/5000/5541.html",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Phishing Site URLs (shawhin/phishing-site-classification)"
+  }
+]

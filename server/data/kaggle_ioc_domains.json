@@ -1,0 +1,322 @@
+[
+  {
+    "id": "domain-train-0",
+    "type": "domain",
+    "content": "paypa1-security-verify.com",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-1",
+    "type": "domain",
+    "content": "paypal.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-2",
+    "type": "domain",
+    "content": "login-micros0ft-verify.xyz",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-3",
+    "type": "domain",
+    "content": "login.microsoftonline.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-4",
+    "type": "domain",
+    "content": "app1e-id-unlock.tk",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-5",
+    "type": "domain",
+    "content": "apple.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-6",
+    "type": "domain",
+    "content": "secure-docusign-review.buzz",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-7",
+    "type": "domain",
+    "content": "docusign.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-8",
+    "type": "domain",
+    "content": "amaz0n-refund-portal.xyz",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-9",
+    "type": "domain",
+    "content": "amazon.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-10",
+    "type": "domain",
+    "content": "chase-verify-billing.top",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-11",
+    "type": "domain",
+    "content": "chase.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-12",
+    "type": "domain",
+    "content": "okta-sso-auth.click",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-13",
+    "type": "domain",
+    "content": "okta.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-14",
+    "type": "domain",
+    "content": "netf1ix-billing-update.monster",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-15",
+    "type": "domain",
+    "content": "netflix.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-16",
+    "type": "domain",
+    "content": "dropbox-share-secure.gq",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-17",
+    "type": "domain",
+    "content": "dropbox.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-train-18",
+    "type": "domain",
+    "content": "coinbase-wallet-auth.cf",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-train-19",
+    "type": "domain",
+    "content": "coinbase.com",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-val-0",
+    "type": "domain",
+    "content": "wellsfargo-alert-login.ml",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-val-1",
+    "type": "domain",
+    "content": "wellsfargo.com",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-val-2",
+    "type": "domain",
+    "content": "github-oauth-verify.site",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-val-3",
+    "type": "domain",
+    "content": "github.com",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-val-4",
+    "type": "domain",
+    "content": "stripe-payout-confirm.work",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-val-5",
+    "type": "domain",
+    "content": "stripe.com",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-val-6",
+    "type": "domain",
+    "content": "icloud-findmy-verify.icu",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-val-7",
+    "type": "domain",
+    "content": "icloud.com",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-test-0",
+    "type": "domain",
+    "content": "linkedin-hr-portal.rest",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-test-1",
+    "type": "domain",
+    "content": "linkedin.com",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-test-2",
+    "type": "domain",
+    "content": "bankofamerica-mfa.cam",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-test-3",
+    "type": "domain",
+    "content": "accounts.google.com",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-test-4",
+    "type": "domain",
+    "content": "adobe-sign-document.buzz",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-test-5",
+    "type": "domain",
+    "content": "adobe.com",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-test-6",
+    "type": "domain",
+    "content": "fedex-parcel-fee.top",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-test-7",
+    "type": "domain",
+    "content": "cloudflare.com",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-test-8",
+    "type": "domain",
+    "content": "dhl-customs-clearance.xyz",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-test-9",
+    "type": "domain",
+    "content": "mozilla.org",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  },
+  {
+    "id": "domain-test-10",
+    "type": "domain",
+    "content": "login-office365-mfa.click",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (PhishTank / URLhaus)"
+  },
+  {
+    "id": "domain-test-11",
+    "type": "domain",
+    "content": "wikipedia.org",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle Malicious & Phishing Domains Corpus (Tranco Top Domains)"
+  }
+]

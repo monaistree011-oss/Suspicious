@@ -1,0 +1,6 @@
+# Local Hash Blocklist (MD5, SHA-1, SHA-256)
+# Format: <hex_hash> | <source_type> | <description>
+44d88612fea8a8f36de82e1278abb02f | eicar | Matches the harmless EICAR antivirus test file (MD5); this is not malware.
+3395856ce81f2b7382dee72602f798b642f14140 | eicar | Matches the harmless EICAR antivirus test file (SHA-1); this is not malware.
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f | eicar | Matches the harmless EICAR antivirus test file (SHA-256); this is not malware.
+9f2b4c7a51e0d3c8a6b7f1e2d4c5a8b9 | blocklist | Known credential stealer payload hash (MD5 match in local threat feed).

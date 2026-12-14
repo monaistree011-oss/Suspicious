@@ -1,0 +1,474 @@
+[
+  {
+    "id": "sms-train-0",
+    "type": "sms",
+    "content": "BANK ALERT: Your debit card ending in 4821 has been locked due to suspicious login. Verify PIN and card details immediately at http://chase-banking-alert-update.click/verify/credentials",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-train-1",
+    "type": "sms",
+    "content": "Hey, are we still meeting at the coffee shop around 3:30 PM after class?",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-train-2",
+    "type": "sms",
+    "content": "DHL Notice: Your parcel delivery failed due to incomplete address. Pay the $2.95 redelivery fee within 12 hours at https://dhl-express-parcel-fee.top/track/confirm-payment",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-train-3",
+    "type": "sms",
+    "content": "Your dentist appointment with Dr. Patel is confirmed for Thursday, May 14 at 10:00 AM. Reply C to confirm.",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-val-4",
+    "type": "sms",
+    "content": "CONGRATULATIONS! You have won a $1,000 Amazon Gift Card! Claim urgently before midnight by entering your banking details at https://amazon-prime-billing-suspend.support/signin/confirm",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-val-5",
+    "type": "sms",
+    "content": "Running 10 minutes late because of traffic on 5th Ave, see you soon!",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-val-6",
+    "type": "sms",
+    "content": "NETFLIX: Your monthly payment failed and your account is suspended. Update your credit card immediately at http://netflix-billing-hold.work/account/payment-update",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-val-7",
+    "type": "sms",
+    "content": "Mom: Can you pick up milk and bread on your way home tonight?",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-test-8",
+    "type": "sms",
+    "content": "IRS Final Notice: Unclaimed tax refund of $1,480 expires today. Submit your SSN and bank routing number now at https://irs-tax-refund-claim.gq/portal/ssn-verification",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-test-9",
+    "type": "sms",
+    "content": "Your package was delivered to the front porch at 2:14 PM.",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-test-10",
+    "type": "sms",
+    "content": "APPLE SECURITY: Your Apple ID was used on an unknown device. Cancel this request immediately or your account will be permanently locked: http://198.51.100.42/apple-id/unlock-account.php",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-test-11",
+    "type": "sms",
+    "content": "Reminder: Team standup starts at 9:15 AM in Conference Room 3B.",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle / UCI SMS Spam & Smishing Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-2",
+    "type": "sms",
+    "content": "Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-0",
+    "type": "sms",
+    "content": "Go until jurong point, crazy.. Available only in bugis n great world la e buffet... Cine there got amore wat...",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-8",
+    "type": "sms",
+    "content": "WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061701461. Claim code KL341. Valid 12 hours only.",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-1",
+    "type": "sms",
+    "content": "Ok lar... Joking wif u oni...",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-9",
+    "type": "sms",
+    "content": "Had your mobile 11 months or more? U R entitled to Update to the latest colour mobiles with camera for Free! Call The Mobile Update Co FREE on 08002986030",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-3",
+    "type": "sms",
+    "content": "U dun say so early hor... U c already then say...",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-11",
+    "type": "sms",
+    "content": "SIX chances to win CASH! From 100 to 20,000 pounds txt> CSH11 and send to 87575. Cost 150p/day, 6days, 16+ TsandCs apply Reply HL 4 info",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-4",
+    "type": "sms",
+    "content": "Nah I don't think he goes to usf, he lives around here though",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-12",
+    "type": "sms",
+    "content": "URGENT! You have won a 1 week FREE membership in our £100,000 Prize Jackpot! Txt the word: CLAIM to No: 81010 T&C www.dbuk.net LCCLTD POBOX 4403LDNW1A7RW18",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-6",
+    "type": "sms",
+    "content": "Even my brother is not like to speak with me. They treat me like aids patent.",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-7",
+    "type": "sms",
+    "content": "As per your request 'Melle Melle (Oru Minnaminunginte Nurungu Vettam)' has been set as your callertune for all Callers. Press *9 to copy your friends Callertune",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-19",
+    "type": "sms",
+    "content": "England v Macedonia - dont miss the goals/team news. Txt ur national team to 87077 eg ENGLAND to 87077 Try:WALES, SCOTLAND 4txt/ú1.20 POBOXox36504W45WQ 16+",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-10",
+    "type": "sms",
+    "content": "I'm gonna be home soon and i don't want to talk about this stuff anymore tonight, k? I've cried enough today.",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-34",
+    "type": "sms",
+    "content": "Thanks for your subscription to Ringtone UK your mobile will be charged £5/month Please confirm by replying YES or NO. If you reply NO you will not be charged",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-14",
+    "type": "sms",
+    "content": "I HAVE A DATE ON SUNDAY WITH WILL!!",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-42",
+    "type": "sms",
+    "content": "07732584351 - Rodger Burns - MSG = We tried to call you re your reply to our sms for a free nokia mobile + free camcorder. Please call now 08000930705 for delivery tomorrow",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-16",
+    "type": "sms",
+    "content": "Oh k...i'm watching here:)",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-54",
+    "type": "sms",
+    "content": "SMS. ac Sptv: The New Jersey Devils and the Detroit Red Wings play Ice Hockey. Correct or Incorrect? End? Reply END SPTV",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-18",
+    "type": "sms",
+    "content": "Fine if thats the way u feel. Thats the way its gota b",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-56",
+    "type": "sms",
+    "content": "Congrats! 1 year special cinema pass for 2 is yours. call 09061209465 now! C Suprman V, Matrix3, StarWars3, etc all 4 FREE! bx420-ip4-5we. 150pm. Dont miss out!",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-20",
+    "type": "sms",
+    "content": "Is that seriously how you spell his name?",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-65",
+    "type": "sms",
+    "content": "As a valued customer, I am pleased to advise you that following recent review of your Mob No. you are awarded with a £1500 Bonus Prize, call 09066364589",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-21",
+    "type": "sms",
+    "content": "I‘m going to try for 2 months ha ha only joking",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-67",
+    "type": "sms",
+    "content": "Urgent UR awarded a complimentary trip to EuroDisinc Trav, Aco&Entry41 Or £1000. To claim txt DIS to 87121 18+6*£1.50(moreFrmMob. ShrAcomOrSglSuplt)10, LS1 3AJ",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-22",
+    "type": "sms",
+    "content": "So ü pay first lar... Then when is da stock comin...",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-93",
+    "type": "sms",
+    "content": "Please call our customer service representative on 0800 169 6031 between 10am-9pm as you have WON a guaranteed £1000 cash or £5000 prize!",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-23",
+    "type": "sms",
+    "content": "Aft i finish my lunch then i go str down lor. Ard 3 smth lor. U finish ur lunch already?",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-95",
+    "type": "sms",
+    "content": "Your free ringtone is waiting to be collected. Simply text the password \"MIX\" to 85069 to verify. Get Usher and Britney. FML, PO Box 5249, MK17 92H. 450Ppw 16",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-24",
+    "type": "sms",
+    "content": "Ffffffffff. Alright no way I can meet up with you sooner?",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-114",
+    "type": "sms",
+    "content": "GENT! We are trying to contact you. Last weekends draw shows that you won a £1000 prize GUARANTEED. Call 09064012160. Claim Code K52. Valid 12hrs only. 150ppm",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-25",
+    "type": "sms",
+    "content": "Just forced myself to eat a slice. I'm really not hungry tho. This sucks. Mark is getting worried. He knows I'm sick when I turn down pizza. Lol",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-117",
+    "type": "sms",
+    "content": "You are a winner U have been specially selected 2 receive £1000 or a 4* holiday (flights inc) speak to a live operator 2 claim 0871277810910p/min (18+)",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-26",
+    "type": "sms",
+    "content": "Lol your always so convincing.",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-120",
+    "type": "sms",
+    "content": "PRIVATE! Your 2004 Account Statement for 07742676969 shows 786 unredeemed Bonus Points. To claim call 08719180248 Identifier Code: 45239 Expires",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-27",
+    "type": "sms",
+    "content": "Did you catch the bus ? Are you frying an egg ? Did you make a tea? Are you eating your mom's left over dinner ? Do you feel my Love ?",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-121",
+    "type": "sms",
+    "content": "URGENT! Your Mobile No. was awarded £2000 Bonus Caller Prize on 5/9/03 This is our final try to contact U! Call from Landline 09064019788 BOX42WR29C, 150PPM",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-28",
+    "type": "sms",
+    "content": "I'm back &amp; we're packing the car now, I'll let you know if there's room",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-123",
+    "type": "sms",
+    "content": "Todays Voda numbers ending 7548 are selected to receive a $350 award. If you have a match please call 08712300220 quoting claim code 4041 standard rates app",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-29",
+    "type": "sms",
+    "content": "Ahhh. Work. I vaguely remember that! What does it feel like? Lol",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-134",
+    "type": "sms",
+    "content": "Sunshine Quiz Wkly Q! Win a top Sony DVD player if u know which country the Algarve is in? Txt ansr to 82277. £1.50 SP:Tyrone",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-30",
+    "type": "sms",
+    "content": "Wait that's still not all that clear, were you not sure about me being sarcastic or that that's why x doesn't want to live with us",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-135",
+    "type": "sms",
+    "content": "Want 2 get laid tonight? Want real Dogging locations sent direct 2 ur mob? Join the UK's largest Dogging Network bt Txting GRAVEL to 69888! Nt. ec2a. 31p.msg@150p",
+    "label": "phishing",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-32",
+    "type": "sms",
+    "content": "K tell me anything about you.",
+    "label": "benign",
+    "split": "test",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-139",
+    "type": "sms",
+    "content": "You'll not rcv any more msgs from the chat svc. For FREE Hardcore services text GO to: 69988 If u get nothing u must Age Verify with yr network & try again",
+    "label": "phishing",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-33",
+    "type": "sms",
+    "content": "For fear of fainting with the of all that housework you just did? Quick have a cuppa",
+    "label": "benign",
+    "split": "val",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-159",
+    "type": "sms",
+    "content": "Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046744435 now to arrange delivery",
+    "label": "phishing",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  },
+  {
+    "id": "sms-35",
+    "type": "sms",
+    "content": "Yup... Ok i go home look at the timings then i msg ü again... Xuhui going to learn on 2nd may too but her lesson is at 8am",
+    "label": "benign",
+    "split": "train",
+    "source": "Kaggle/UCI SMS Spam Collection (ucirvine/sms_spam)"
+  }
+]
